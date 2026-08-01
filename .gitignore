@@ -1,0 +1,6 @@
+# 진단 설정 파일에는 평문 FTP 비밀번호가 들어가므로 커밋 금지
+scan_ftp.json
+*.local.json
+
+__pycache__/
+*.pyc
